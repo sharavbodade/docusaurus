@@ -801,6 +801,25 @@ export default {
 };
 ```
 
+To match the built-in styling across the top navbar, dropdown menus, and the mobile sidebar menu, you can combine Infima's context-scoped classes on elements inside `value` (for example, `navbar__link menu__link` for a top-level link, or `dropdown__link menu__link` inside a dropdown). Each class only applies within its matching container.
+
+```js title="docusaurus.config.js"
+export default {
+  themeConfig: {
+    navbar: {
+      items: [
+        {
+          type: 'html',
+          position: 'right',
+          value:
+            '<a class="navbar__link menu__link" href="https://example.com">Custom link</a>',
+        },
+      ],
+    },
+  },
+};
+```
+
 ### Auto-hide sticky navbar {/* #auto-hide-sticky-navbar */}
 
 You can enable this cool UI feature that automatically hides the navbar when a user starts scrolling down the page, and show it again when the user scrolls up.

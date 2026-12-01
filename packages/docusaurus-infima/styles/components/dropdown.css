@@ -58,7 +58,7 @@
   transition-timing-function: var(--ifm-transition-timing-default);
 }
 
-.dropdown__link {
+:where(.dropdown__menu) .dropdown__link {
   border-radius: 0.25rem;
   color: var(--ifm-dropdown-link-color);
   display: block;
@@ -68,15 +68,15 @@
   white-space: nowrap;
 }
 
-.dropdown__link:hover,
-.dropdown__link--active {
+:where(.dropdown__menu) .dropdown__link:hover,
+:where(.dropdown__menu) .dropdown__link--active {
   background-color: var(--ifm-dropdown-hover-background-color);
   color: var(--ifm-dropdown-link-color);
   text-decoration: none;
 }
 
-.dropdown__link--active,
-.dropdown__link--active:hover {
+:where(.dropdown__menu) .dropdown__link--active,
+:where(.dropdown__menu) .dropdown__link--active:hover {
   --ifm-dropdown-link-color: var(--ifm-link-color);
 }
 
